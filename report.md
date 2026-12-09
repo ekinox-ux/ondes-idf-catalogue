@@ -1,8 +1,8 @@
-# Rapport de vérification — 2026-12-08T13:09:46Z
+# Rapport de vérification — 2026-12-09T14:45:43Z
 
 - Stations jouables : **97/107**
-- Flux testés : 144, valides : 141
-- En échec mais conservés (moins de 3 nuits) : rme, sequence-radio, vivre-fm
+- Flux testés : 144, valides : 142
+- En échec mais conservés (moins de 3 nuits) : rme, vivre-fm
 - Réparées automatiquement : aucune
 - Ajoutées depuis la seed : aucune
 - Sans flux : live-festival, frequence-india, radio-ter, aasman, pi-mg, judaiques-fm, tek-radio, paname, trace-radio, hitmix
