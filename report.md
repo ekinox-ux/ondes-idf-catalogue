@@ -1,4 +1,4 @@
-# Rapport de vérification — 2026-12-15T21:36:39Z
+# Rapport de vérification — 2026-12-16T13:26:23Z
 
 - Stations jouables : **96/107**
 - Flux testés : 144, valides : 142
